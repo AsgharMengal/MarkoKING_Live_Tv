@@ -1,0 +1,748 @@
+[
+    {
+        "id": "j_madni",
+        "name": "Madni Channel",
+        "network": "jazz_tv",
+        "main_category": "islamic",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/madani-channel-live.webp?id=67",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Madni-abr\/live\/vsat-94",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Madni-abr\/live\/vsat-94H\/chunks.m3u8"
+    },
+    {
+        "id": "j_makkah",
+        "name": "Saudi Makkah",
+        "network": "jazz_tv",
+        "main_category": "islamic",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/saudi-quran-makkah-tv-hd-live.webp?id=28",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Saudimakkah-abr\/live\/142",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Saudimakkah-abr\/live\/142H\/chunks.m3u8"
+    },
+    {
+        "id": "j_sunnah",
+        "name": "Saudi Sunnah",
+        "network": "jazz_tv",
+        "main_category": "islamic",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/saudi-sunnah-madinah-tv-hd-live.webp?id=42",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/SaudiSunnah-abr\/live\/vsat-149",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/SaudiSunnah-abr\/live\/vsat-149H\/chunks.m3u8"
+    },
+    {
+        "id": "j_tensports",
+        "name": "Ten Sports",
+        "network": "jazz_tv",
+        "main_category": "sports",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/ten-sports-hd-logo.webp?id=41",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/157-3",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/157-3H\/chunks.m3u8"
+    },
+    {
+        "id": "j_ptvsports",
+        "name": "PTV Sports",
+        "network": "jazz_tv",
+        "main_category": "sports",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/1750321954030.webp?id=35",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/PTVSports-abr\/live\/189",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/PTVSports-abr\/live\/189H\/chunks.m3u8"
+    },
+    {
+        "id": "j_eurosport",
+        "name": "Eurosport",
+        "network": "jazz_tv",
+        "main_category": "sports",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/1686912440-logo.webp?id=51",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Eurosport-abr\/live\/182",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Eurosport-abr\/live\/182H\/chunks.m3u8"
+    },
+    {
+        "id": "j_geonews",
+        "name": "Geo News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/geo-news-live.webp?id=60",
+        "base_link": "https:\/\/cdn07lhr.tamashaweb.com:8087\/jazzauth\/vsat-geonews-abr\/live\/vsat-93",
+        "fast_link": "https:\/\/cdn07lhr.tamashaweb.com:8087\/jazzauth\/vsat-geonews-abr\/live\/vsat-93H\/chunks.m3u8"
+    },
+    {
+        "id": "j_arynews",
+        "name": "ARY News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/1684242189-logo.webp?id=80",
+        "base_link": "https:\/\/cdn07isb.tamashaweb.com:8087\/jazzauth\/vsat-arynews-abr\/live\/83",
+        "fast_link": "https:\/\/cdn07isb.tamashaweb.com:8087\/jazzauth\/vsat-arynews-abr\/live\/83H\/chunks.m3u8"
+    },
+    {
+        "id": "j_samaa",
+        "name": "Samaa TV",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/samaa-tv-live.webp?id=53",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/samaaTV-abr\/live\/vsat-123",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/samaaTV-abr\/live\/vsat-123H\/chunks.m3u8"
+    },
+    {
+        "id": "j_expressnews",
+        "name": "Express News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/express-news-live.webp?id=19",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/expressnews-abr\/live\/vsat-91",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/expressnews-abr\/live\/vsat-91H\/chunks.m3u8"
+    },
+    {
+        "id": "j_dawn",
+        "name": "Dawn News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/dawn-news-live.webp?id=71",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DawnNews-abr\/live\/vsat-130",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DawnNews-abr\/live\/vsat-130H\/chunks.m3u8"
+    },
+    {
+        "id": "j_bolnews",
+        "name": "Bol News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/bol-news-live.webp?id=31",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/BolNews-abr\/live\/vsat-145",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/BolNews-abr\/live\/vsat-145H\/chunks.m3u8"
+    },
+    {
+        "id": "j_humnews",
+        "name": "Hum News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/HUM-News-Channel-logo.webp?id=85",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/humnews-abr\/live\/vsat-85",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/humnews-abr\/live\/vsat-85H\/chunks.m3u8"
+    },
+    {
+        "id": "j_cnn",
+        "name": "CNN",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/cnn-news-live.webp?id=16",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Livecnn-abr\/live\/vsat-148",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Livecnn-abr\/live\/vsat-148H\/chunks.m3u8"
+    },
+    {
+        "id": "j_humtv",
+        "name": "Hum TV",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzive\/uploads\/channels\/logo\/HUM-TV-Channel-logo.webp?id=30",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/humTV-abr\/live\/vsat-humtv-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/humTV-abr\/live\/vsat-humtv-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_arydigital",
+        "name": "ARY Digital",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/ary-digital-live-logo.webp?id=71",
+        "base_link": "https:\/\/cdn07isb.tamashaweb.com:8087\/jazzauth\/vsat-arydigital-abr\/live\/84",
+        "fast_link": "https:\/\/cdn07isb.tamashaweb.com:8087\/jazzauth\/vsat-arydigital-abr\/live\/84H\/chunks.m3u8"
+    },
+    {
+        "id": "j_geotv",
+        "name": "Geo Entertainment",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/geo-entertainment-live.webp?id=76",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/GeoEntertainment-abr\/live\/vsat-geotv-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/GeoEntertainment-abr\/live\/vsat-geotv-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_bolent",
+        "name": "Bol Entertainment",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/bol-entertainment-live.webp?id=60",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/BolEntertainment-abr\/live\/vsat-144",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/BolEntertainment-abr\/live\/vsat-144H\/chunks.m3u8"
+    },
+    {
+        "id": "j_ptvhome",
+        "name": "PTV Home",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/1750321510303.webp?id=49",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/PTVHome-abr\/live\/190",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/PTVHome-abr\/live\/190H\/chunks.m3u8"
+    },
+    {
+        "id": "j_filmax",
+        "name": "Filmax",
+        "network": "jazz_tv",
+        "main_category": "movies",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/filmax-live.webp?id=43",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Filmax-abr\/live\/vsat-filmax-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Filmax-abr\/live\/vsat-filmax-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_cartoon",
+        "name": "Cartoon Network",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/cartoon-network-live.webp?id=92",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/cartoonnetwork-abr\/live\/87",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/cartoonnetwork-abr\/live\/87H\/chunks.m3u8"
+    },
+    {
+        "id": "j_discovery",
+        "name": "Discovery HD",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/discover-pakistan-live-logo.webp?id=58",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DiscoveryHD-abr\/live\/178",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DiscoveryHD-abr\/live\/178H\/chunks.m3u8"
+    },
+    {
+        "id": "j_abn",
+        "name": "ABN News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/1686912075-logo.webp?id=43",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/ABNnews-abr\/live\/161",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/ABNnews-abr\/live\/161H\/chunks.m3u8"
+    },
+    {
+        "id": "j_kashish",
+        "name": "Kashish TV",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/kashish-live.webp?id=13",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/KashishTV-abr\/live\/vsat-115",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/KashishTV-abr\/live\/vsat-115H\/chunks.m3u8"
+    },
+    {
+        "id": "j_aajnews",
+        "name": "Aaj News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/aaj-news-live.webp?id=50",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/AajNews-abr\/live\/124",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/AajNews-abr\/live\/124H\/chunks.m3u8"
+    },
+    {
+        "id": "j_aplus",
+        "name": "Aplus",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/a-plus-live.webp?id=39",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Aplus-abr\/live\/vsat-112",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Aplus-abr\/live\/vsat-112H\/chunks.m3u8"
+    },
+    {
+        "id": "j_sindhtv",
+        "name": "Sindh TV",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/sindh-tv-live.webp?id=47",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/sindhTV-abr\/live\/vsat-sindhtv-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/sindhTV-abr\/live\/vsat-sindhtv-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_ltn",
+        "name": "LTN Family",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/ltn-family-live.webp?id=48",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/LTNFamily-abr\/live\/vsat-ltntv-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/LTNFamily-abr\/live\/vsat-ltntv-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_ktnnews",
+        "name": "KTN News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/ktn-news-live.webp?id=82",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/ktnNews-abr\/live\/vsat-132",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/ktnNews-abr\/live\/vsat-132H\/chunks.m3u8"
+    },
+    {
+        "id": "j_sach",
+        "name": "Sach TV",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/such-tv-live.webp?id=47",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/SachTV\/live\/vsat-suchnews-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/SachTV\/live\/vsat-suchnews-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_roz",
+        "name": "Roz News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/roze-news-live.webp?id=84",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/RozNews-abr\/live\/vsat-126",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/RozNews-abr\/live\/vsat-126H\/chunks.m3u8"
+    },
+    {
+        "id": "j_aajent",
+        "name": "Aaj Entertainment",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/aaj-entertainment-live.webp?id=86",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/AajEntertainment-abr\/live\/125",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/AajEntertainment-abr\/live\/125H\/chunks.m3u8"
+    },
+    {
+        "id": "j_discpak",
+        "name": "Discovery Pakistan",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/discover-pakistan-live-logo.webp?id=67",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DiscoveryPakistan-abr\/live\/vsat-108",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DiscoveryPakistan-abr\/live\/vsat-108H\/chunks.m3u8"
+    },
+    {
+        "id": "j_lhrrang",
+        "name": "Lahore Rung",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/lahore-rang-logo.webp?id=57",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/LahoreRung-abr\/live\/179",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/LahoreRung-abr\/live\/179H\/chunks.m3u8"
+    },
+    {
+        "id": "j_newsone",
+        "name": "News One",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/news-one-live.webp?id=96",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/NewsOne-abr\/live\/vsat-92",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/NewsOne-abr\/live\/vsat-92H\/chunks.m3u8"
+    },
+    {
+        "id": "j_mehran",
+        "name": "Mehran TV",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/mehran-tv-logo.webp?id=64",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/MehranTV-abr\/live\/159-2",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/MehranTV-abr\/live\/159-2H\/chunks.m3u8"
+    },
+    {
+        "id": "j_public",
+        "name": "Public TV",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/public-news-live.webp?id=50",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/PublicTV-abr\/live\/vsat-120",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/PublicTV-abr\/live\/vsat-120H\/chunks.m3u8"
+    },
+    {
+        "id": "j_a1",
+        "name": "A1 TV",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/a1-tv-live.webp?id=24",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/A1TV-abr\/live\/vsat-124",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/A1TV-abr\/live\/vsat-124H\/chunks.m3u8"
+    },
+    {
+        "id": "j_avtkhyber",
+        "name": "AVT Khyber TV",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/1685537734-logo.webp?id=62",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/AVTkhyberTV-abr\/live\/vsat-97",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/AVTkhyberTV-abr\/live\/vsat-97H\/chunks.m3u8"
+    },
+    {
+        "id": "j_ch5",
+        "name": "Channel 5",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/channel-five-live.webp?id=18",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Channel5-abr\/live\/vsat-channel5-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/Channel5-abr\/live\/vsat-channel5-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_city42",
+        "name": "City 42",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/city-42-live.webp?id=80",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/city42-abr\/live\/vsat-111",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/city42-abr\/live\/vsat-111H\/chunks.m3u8"
+    },
+    {
+        "id": "j_sindhnews",
+        "name": "Sindh News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/sindh-tv-news-live.webp?id=32",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/SindhNews-abr\/live\/vsat-80",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/SindhNews-abr\/live\/vsat-80H\/chunks.m3u8"
+    },
+    {
+        "id": "j_rohitv",
+        "name": "Rohi TV",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/rohi-live.webp?id=67",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/RohiTV-abr\/live\/vsat-114",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/RohiTV-abr\/live\/vsat-114H\/chunks.m3u8"
+    },
+    {
+        "id": "j_khybernews",
+        "name": "Khyber News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/1685537412-logo.webp?id=94",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/KhyberNews-abr\/live\/vsat-98",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/KhyberNews-abr\/live\/vsat-98H\/chunks.m3u8"
+    },
+    {
+        "id": "j_k21",
+        "name": "K21",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/k21-news-live.webp?id=93",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/K21-abr\/live\/vsat-k21-",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/K21-abr\/live\/vsat-k21-H\/chunks.m3u8"
+    },
+    {
+        "id": "j_waseeb",
+        "name": "Waseeb",
+        "network": "jazz_tv",
+        "main_category": "others",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/waseb-live.webp?id=22",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/waseeb-abr\/live\/130",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/waseeb-abr\/live\/130H\/chunks.m3u8"
+    },
+    {
+        "id": "j_city41",
+        "name": "City 41 News",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/city41-live.webp?id=88",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/city41News-abr\/live\/143",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/city41News-abr\/live\/143H\/chunks.m3u8"
+    },
+    {
+        "id": "j_mashriq",
+        "name": "Mashriq TV",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/mashriq-tv-live.webp?id=74",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/mashriqtv-abr\/live\/109",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/mashriqtv-abr\/live\/109H\/chunks.m3u8"
+    },
+    {
+        "id": "j_dwnews",
+        "name": "DW News (English)",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/DW-english-live.webp?id=73",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DWNews-abr\/live\/136-4A",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/DWNews-abr\/live\/136-4AH\/chunks.m3u8"
+    },
+    {
+        "id": "j_8xm",
+        "name": "8XM",
+        "network": "jazz_tv",
+        "main_category": "music",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/8xm-live.webp?id=73",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/8xm-abr\/live\/131",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/8xm-abr\/live\/131H\/chunks.m3u8"
+    },
+    {
+        "id": "j_ktnent",
+        "name": "KTN Entertainment",
+        "network": "jazz_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/canvas.tamashaweb.com\/jazzlive\/uploads\/channels\/logo\/ktn-entertainment-live.webp?id=35",
+        "base_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/ktnEntertainment-abr\/live\/vsat-105",
+        "fast_link": "https:\/\/cdn12isb.tamashaweb.com:8087\/jazzauth\/ktnEntertainment-abr\/live\/vsat-105H\/chunks.m3u8"
+    },
+    {
+        "id": "z_madni",
+        "name": "Madni Channel",
+        "network": "zong_tv",
+        "main_category": "islamic",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Madni-TV-mjunoon.webp",
+        "base_link": "https:\/\/cdn5.mjunoon.tv:8087\/web\/Madni-121\/live\/121",
+        "fast_link": "https:\/\/cdn5.mjunoon.tv:8087\/web\/Madni-121\/live\/121H\/chunks.m3u8"
+    },
+    {
+        "id": "z_saudiquran",
+        "name": "Saudi Quran",
+        "network": "zong_tv",
+        "main_category": "islamic",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Quran-Tv-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/SaudiQuran-142\/live\/142",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/SaudiQuran-142\/live\/142M\/chunks.m3u8"
+    },
+    {
+        "id": "z_saudisunnah",
+        "name": "Saudi Sunnah",
+        "network": "zong_tv",
+        "main_category": "islamic",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Sunnah-TV-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/SaudiSunnah-141\/live\/141",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/SaudiSunnah-141\/live\/141H\/chunks.m3u8"
+    },
+    {
+        "id": "z_champion",
+        "name": "Champion TV",
+        "network": "zong_tv",
+        "main_category": "sports",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/champion-tv-mjunoon.webp",
+        "base_link": "https:\/\/cdn5.mjunoon.tv:8087\/web\/champion-177\/live\/177",
+        "fast_link": "https:\/\/cdn5.mjunoon.tv:8087\/web\/champion-177\/live\/177H\/chunks.m3u8"
+    },
+    {
+        "id": "z_samaa",
+        "name": "Samaa TV",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/samaa-tv-mjunoon.webp",
+        "base_link": "https:\/\/cdn5.mjunoon.tv:8087\/web\/SAMAA-173\/live\/173",
+        "fast_link": "https:\/\/cdn5.mjunoon.tv:8087\/web\/SAMAA-173\/live\/173H\/chunks.m3u8"
+    },
+    {
+        "id": "z_gnn",
+        "name": "GNN News",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/gnn.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/gnnnews-181\/live\/181",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/gnnnews-181\/live\/181M\/chunks.m3u8"
+    },
+    {
+        "id": "z_abbtak",
+        "name": "Abb Takk",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Abb-Takk-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/AbbTakNews-133\/live\/133",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/AbbTakNews-133\/live\/133H\/chunks.m3u8"
+    },
+    {
+        "id": "z_neo",
+        "name": "Neo News",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Neo-News-logo-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Neo-110\/live\/110",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Neo-110\/live\/110M\/chunks.m3u8"
+    },
+    {
+        "id": "z_lhrrang",
+        "name": "Lahore Rang",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Lahore-Rang-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/lhrrang-179\/live\/179",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/lhrrang-179\/live\/179M\/chunks.m3u8"
+    },
+    {
+        "id": "z_cnn",
+        "name": "CNN",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/cnn-news-logo-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/cnn-86\/live\/86",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/cnn-86\/live\/86H\/chunks.m3u8"
+    },
+    {
+        "id": "z_aljazeera",
+        "name": "Al Jazeera",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/aljazeera-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/aljazeera-148\/live\/148",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/aljazeera-148\/live\/148M\/chunks.m3u8"
+    },
+    {
+        "id": "z_dw",
+        "name": "DW News",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/DW-Logo-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/DW-136-4A\/live\/136-4A",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/DW-136-4A\/live\/136-4AH\/chunks.m3u8"
+    },
+    {
+        "id": "z_khyber",
+        "name": "Khyber News",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Khaber-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KhyberNews-160\/live\/160",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KhyberNews-160\/live\/160M\/chunks.m3u8"
+    },
+    {
+        "id": "z_timenews",
+        "name": "Time News",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/times_news-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/time-news-172\/live\/172",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/time-news-172\/live\/172M\/chunks.m3u8"
+    },
+    {
+        "id": "z_ktnnews",
+        "name": "KTN News",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/KTN-news-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KTNNews-151\/live\/151",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KTNNews-151\/live\/151M\/chunks.m3u8"
+    },
+    {
+        "id": "z_trt",
+        "name": "TRT World",
+        "network": "zong_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/TRT-World-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/TRTENG-153\/live\/153",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/TRTENG-153\/live\/153H\/chunks.m3u8"
+    },
+    {
+        "id": "z_tvone",
+        "name": "TV One",
+        "network": "zong_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Tvone-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/TV1-129\/live\/129",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/TV1-129\/live\/129H\/chunks.m3u8"
+    },
+    {
+        "id": "z_urdu1",
+        "name": "Urdu 1",
+        "network": "zong_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Urdu-1-mjunoon.webp",
+        "main_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Urdu1-158-4\/playlist.m3u8"
+    },
+    {
+        "id": "z_apna",
+        "name": "Apna Channel",
+        "network": "zong_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Apna-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/ApnaChannel-134\/live\/134",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/ApnaChannel-134\/live\/134H\/chunks.m3u8"
+    },
+    {
+        "id": "z_avt",
+        "name": "AVT Khyber",
+        "network": "zong_tv",
+        "main_category": "drama",
+        "logo": "https:\/\/cimages.mjunoon.tv:10088\/avt-khyber-tv-live.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/AVTKhyber-114\/live\/114",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/AVTKhyber-114\/live\/114M\/chunks.m3u8"
+    },
+    {
+        "id": "z_8xm",
+        "name": "8XM",
+        "network": "zong_tv",
+        "main_category": "music",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/8xm-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/8XM-131\/live\/131",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/8XM-131\/live\/131H\/chunks.m3u8"
+    },
+    {
+        "id": "z_jalwa",
+        "name": "Jalwa TV",
+        "network": "zong_tv",
+        "main_category": "music",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Jalwa-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/JalwaTV-135\/live\/135",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/JalwaTV-135\/live\/135M\/chunks.m3u8"
+    },
+    {
+        "id": "z_movieone",
+        "name": "Movie One",
+        "network": "zong_tv",
+        "main_category": "movies",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/movie-one-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/movie-one-176\/live\/176",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/movie-one-176\/live\/176H\/chunks.m3u8"
+    },
+    {
+        "id": "z_cartoon",
+        "name": "Cartoon Network",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/cartoon-network-logo-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/cartoon-network-87\/live\/87",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/cartoon-network-87\/live\/87H\/chunks.m3u8"
+    },
+    {
+        "id": "z_animal",
+        "name": "Animal Planet",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/animal-planet-logo.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Animal-Planet-158-3\/live\/158-3",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Animal-Planet-158-3\/live\/158-3M\/chunks.m3u8"
+    },
+    {
+        "id": "z_waseb",
+        "name": "Waseb",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Waseb-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/WASEB-130\/live\/130",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/WASEB-130\/live\/130M\/chunks.m3u8"
+    },
+    {
+        "id": "z_kashish",
+        "name": "Kashish",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Kashish-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Kashish-150\/live\/150",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/Kashish-150\/live\/150M\/chunks.m3u8"
+    },
+    {
+        "id": "z_pashto",
+        "name": "Pashto TV",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Pashto1-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/PASHTOTV-119\/live\/119",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/PASHTOTV-119\/live\/119M\/chunks.m3u8"
+    },
+    {
+        "id": "z_afghan",
+        "name": "Afghan TV",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Afghan-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/afghantv-154\/live\/154",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/afghantv-154\/live\/154M\/chunks.m3u8"
+    },
+    {
+        "id": "z_ktn",
+        "name": "KTN",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/KTN-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KTN-149\/live\/149",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KTN-149\/live\/149M\/chunks.m3u8"
+    },
+    {
+        "id": "z_kay2",
+        "name": "Kay 2",
+        "network": "zong_tv",
+        "main_category": "others",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Kay2-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KAY2-127\/live\/127",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KAY2-127\/live\/127M\/chunks.m3u8"
+    },
+    {
+        "id": "ch_69e316ec8b1f0",
+        "name": "Marko tv",
+        "network": "jazz_tv",
+        "main_category": "news",
+        "logo": "https:\/\/images.mjunoon.tv:8181\/logo\/Kay2-mjunoon.webp",
+        "base_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KAY2-127\/live\/127",
+        "fast_link": "https:\/\/vodzong.mjunoon.tv:8087\/web\/KAY2-127\/live\/127M\/chunks.m3u8"
+    }
+]
